@@ -1,0 +1,10 @@
+export const selectPropertyState = (state) => state.property;
+export const selectAllProperties = (state) => state.property.properties;
+export const selectVacantSoonProperties = (state) => state.property.vacantSoonProperties;
+export const selectSelectedProperty = (state) => state.property.selectedProperty;
+export const selectPropertyLoading = (state) => state.property.loading;
+export const selectPropertyError = (state) => state.property.error;
+export const selectPropertyFilters = (state) => state.property.filters;
+export const selectPropertySearch = (state) => state.property.search;
+export const selectPropertySort = (state) => state.property.sort;
+export const selectPropertyPagination = (state) => state.property.pagination;
